@@ -4,7 +4,8 @@
 https://a0963730392-wq.github.io/portfolio011/
 
 ## 2. 本週成品截圖
-<img width="881" height="184" alt="image" src="https://github.com/user-attachments/assets/3dea5d4a-d4b5-4c5e-92d4-fa224e59bbb8" />
+<img width="1904" height="849" alt="image" src="https://github.com/user-attachments/assets/cb59617f-7c73-44ba-b231-85fbbd1da2d0" />
+
 
 
 ## 3. 本週我修改了哪裡？
