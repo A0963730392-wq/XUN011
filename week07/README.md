@@ -4,7 +4,8 @@
 https://a0963730392-wq.github.io/portfolio011/
 
 ## 2. 本週成品截圖
-（請直接按 Ctrl + V 貼上你的網頁畫面截圖）
+<img width="881" height="184" alt="image" src="https://github.com/user-attachments/assets/3dea5d4a-d4b5-4c5e-92d4-fa224e59bbb8" />
+
 
 ## 3. 本週我修改了哪裡？
 -
